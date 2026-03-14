@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EcoAware — Report Waste Issue</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Roboto:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script defer src="js/storage.js"></script>
+    <script defer src="js/data.js"></script>
+    <script defer src="js/main.js"></script>
+    <script defer src="js/reports.js"></script>
+  </head>
+  <body>
+    <a href="#main" class="skip-link">Skip to main content</a>
+    <header class="site-header" role="banner">
+      <div class="site-header__inner">
+        <a href="index.html" class="site-header__brand" aria-label="EcoAware home">
+          <span class="logo-mark" aria-hidden="true">EA</span>
+          <span>EcoAware</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <ul class="site-nav__list">
+            <li><a class="site-nav__link" href="index.html">Home</a></li>
+            <li><a class="site-nav__link" href="categories.html">Categories</a></li>
+            <li><a class="site-nav__link" href="quiz.html">Quiz</a></li>
+            <li><a class="site-nav__link" href="report.html">Report</a></li>
+            <li><a class="site-nav__link" href="dashboard.html">Dashboard</a></li>
+            <li><a class="site-nav__link" href="about.html">About</a></li>
+          </ul>
+        </nav>
+
+        <div class="utility-actions" aria-label="Utilities">
+          <div class="language-toggle" role="group" aria-label="Select language">
+            <button type="button" data-lang-toggle="en" aria-pressed="true">EN</button>
+            <span aria-hidden="true">|</span>
+            <button type="button" data-lang-toggle="hi" aria-pressed="false">HI</button>
+          </div>
+          <a href="poster.html" class="print-trigger" data-print-poster aria-label="Print awareness poster">
+            <svg
+              class="icon--sm"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M7 9V4h10v5" />
+              <rect x="6" y="13" width="12" height="7" rx="1.2" />
+              <path d="M6 13H4.4A1.4 1.4 0 013 11.6V10a2 2 0 012-2h14a2 2 0 012 2v1.6a1.4 1.4 0 01-1.4 1.4H18" />
+              <circle cx="18" cy="11" r="0.8" />
+            </svg>
+            <span>Print Poster</span>
+          </a>
+        </div>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          data-menu-toggle
+          aria-expanded="false"
+          aria-controls="primary-mobile-nav"
+          aria-label="Toggle navigation"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <nav
+      class="site-nav__mobile"
+      id="primary-mobile-nav"
+      data-mobile-nav
+      aria-label="Primary navigation mobile"
+      aria-hidden="true"
+    >
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link" href="index.html">Home</a></li>
+        <li><a class="site-nav__link" href="categories.html">Categories</a></li>
+        <li><a class="site-nav__link" href="quiz.html">Quiz</a></li>
+        <li><a class="site-nav__link" href="report.html">Report</a></li>
+        <li><a class="site-nav__link" href="dashboard.html">Dashboard</a></li>
+        <li><a class="site-nav__link" href="about.html">About</a></li>
+      </ul>
+      <div class="utility-actions utility-actions--mobile">
+        <div class="language-toggle" role="group" aria-label="Select language mobile">
+          <button type="button" data-lang-toggle="en" aria-pressed="true">EN</button>
+          <span aria-hidden="true">|</span>
+          <button type="button" data-lang-toggle="hi" aria-pressed="false">HI</button>
+        </div>
+        <a href="poster.html" class="print-trigger" data-print-poster aria-label="Print awareness poster">
+          <svg
+            class="icon--sm"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M7 9V4h10v5" />
+            <rect x="6" y="13" width="12" height="7" rx="1.2" />
+            <path d="M6 13H4.4A1.4 1.4 0 013 11.6V10a2 2 0 012-2h14a2 2 0 012 2v1.6a1.4 1.4 0 01-1.4 1.4H18" />
+            <circle cx="18" cy="11" r="0.8" />
+          </svg>
+          <span>Print</span>
+        </a>
+      </div>
+    </nav>
+
+    <main id="main" class="page page--report" data-page="report" tabindex="-1">
+      <section class="section report-hero" data-animate>
+        <div class="container stack">
+          <span class="section__eyebrow">Community action</span>
+          <h1>Report Waste Issue</h1>
+          <p>Report problem spots in your locality. Reports are stored locally for demo purposes.</p>
+          <p>Use this flow to demonstrate how a real-world system could collect essential details before dispatching a cleanup team.</p>
+        </div>
+      </section>
+
+      <section class="section" data-animate>
+        <div class="container report-grid">
+          <form class="card report-form" data-report-form novalidate>
+            <h2 class="card__title">Submit a new report</h2>
+            <div class="stack">
+              <div class="form-control">
+                <label for="report-name">Name <span class="helper-text">(optional)</span></label>
+                <input class="input" id="report-name" name="name" type="text" placeholder="Enter your name" autocomplete="name" />
+              </div>
+
+              <div class="form-control">
+                <label for="report-contact">Contact <span class="helper-text">(email or phone, optional)</span></label>
+                <input
+                  class="input"
+                  id="report-contact"
+                  name="contact"
+                  type="text"
+                  placeholder="e.g., email@example.com or +91 98765 43210"
+                  autocomplete="email"
+                />
+              </div>
+
+              <div class="form-control">
+                <label for="report-location">Location <span class="helper-text">(required)</span></label>
+                <input
+                  class="input"
+                  id="report-location"
+                  name="location"
+                  type="text"
+                  placeholder="e.g., Sector 12, Jaipur"
+                  required
+                />
+                <p class="helper-text">Describe the street, landmark, or neighbourhood so others can find it easily.</p>
+              </div>
+
+              <div class="form-control">
+                <label for="report-category">Category <span class="helper-text">(required)</span></label>
+                <select id="report-category" name="category" required>
+                  <option value="">Select category</option>
+                  <option value="plastic">Plastic</option>
+                  <option value="food">Food</option>
+                  <option value="ewaste">E-Waste</option>
+                  <option value="industrial">Industrial</option>
+                </select>
+              </div>
+
+              <div class="form-control">
+                <label for="report-description">Description <span class="helper-text">(required)</span></label>
+                <textarea
+                  id="report-description"
+                  name="description"
+                  maxlength="200"
+                  rows="4"
+                  placeholder="Summarise the issue in under 200 characters."
+                  required
+                ></textarea>
+                <p class="helper-text"><span data-description-count>0</span>/200 characters used.</p>
+              </div>
+
+              <div class="form-control">
+                <label for="report-photo">Photo <span class="helper-text">(optional preview only)</span></label>
+                <input id="report-photo" name="photo" type="file" accept="image/*" />
+                <p class="helper-text">Images are not uploaded to a server — a preview helps during demos.</p>
+                <div class="report-photo-preview" data-photo-preview hidden>
+                  <img alt="Selected report preview" />
+                  <button type="button" class="btn btn--ghost" data-clear-photo>Remove photo</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="report-form__actions">
+              <button class="btn btn--primary" type="submit">Submit report</button>
+              <div class="form-feedback" aria-live="polite" data-form-feedback></div>
+            </div>
+          </form>
+
+          <aside class="card report-info">
+            <h2 class="card__title">Demo flow tips</h2>
+            <ul>
+              <li>Explain that all reports stay in <code>localStorage</code> on this device.</li>
+              <li>Highlight the validation checks before a report can be saved.</li>
+              <li>Show how the Dashboard summarises categories using this data.</li>
+              <li>Discuss how a backend service could replace local storage in production.</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section section--light" data-animate>
+        <div class="container">
+          <div class="section__intro">
+            <span class="section__eyebrow">Saved reports</span>
+            <h2>Locally stored submissions</h2>
+            <p>Use these entries to demonstrate filtering, follow-up actions, or clean-up planning.</p>
+          </div>
+          <div class="card report-table-card">
+            <div class="report-table__header">
+              <div>
+                <h3 class="card__title">Recent reports</h3>
+                <p class="helper-text">Sorted with the most recent submission first.</p>
+              </div>
+              <button class="btn btn--ghost" type="button" data-clear-reports>Clear demo data</button>
+            </div>
+            <div class="report-table__body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th scope="col">Date</th>
+                    <th scope="col">Location</th>
+                    <th scope="col">Category</th>
+                    <th scope="col">Description</th>
+                    <th scope="col" class="table__actions">Actions</th>
+                  </tr>
+                </thead>
+                <tbody data-report-table>
+                  <tr>
+                    <td colspan="5">No reports yet. Submit one using the form.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="modal" data-report-modal aria-hidden="true">
+        <div class="modal__panel report-modal__panel" role="dialog" aria-modal="true" aria-labelledby="report-modal-title">
+          <button class="modal__close" type="button" data-report-modal-close aria-label="Close report details">&times;</button>
+          <header class="report-modal__header">
+            <span class="badge" data-report-modal-category></span>
+            <h3 id="report-modal-title"></h3>
+            <p class="helper-text">Data saved locally for demo purposes only.</p>
+          </header>
+          <dl class="report-modal__details">
+            <div><dt>Location</dt><dd data-report-modal-location></dd></div>
+            <div><dt>Submitted</dt><dd data-report-modal-date></dd></div>
+            <div><dt>Description</dt><dd data-report-modal-description></dd></div>
+            <div><dt>Reporter</dt><dd data-report-modal-name></dd></div>
+            <div><dt>Contact</dt><dd data-report-modal-contact></dd></div>
+          </dl>
+          <figure class="report-modal__photo" data-report-modal-photo hidden>
+            <img alt="Report photo preview" />
+            <figcaption>Optional field: photos are stored only during this session.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="site-footer__top">
+          <a class="site-footer__brand" href="index.html" aria-label="EcoAware home">
+            <span class="logo-mark" aria-hidden="true">EA</span>
+            EcoAware
+          </a>
+          <ul class="site-footer__links">
+            <li><a class="site-footer__link" href="about.html">About</a></li>
+            <li><a class="site-footer__link" href="mailto:team@ecoaware.demo">Contact</a></li>
+            <li><a class="site-footer__link" href="#">Privacy</a></li>
+          </ul>
+          <div class="site-footer__social" aria-label="Follow EcoAware">
+            <a href="https://twitter.com" aria-label="EcoAware on X">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round">
+                <path d="M4 4l16 16M20 4L4 20" />
+              </svg>
+            </a>
+            <a href="https://linkedin.com" aria-label="EcoAware on LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round">
+                <path d="M6.5 6.5a1.5 1.5 0 11-.01-3 1.5 1.5 0 01.01 3zM5 9h3v9H5zM10 9h3v1.5a3 3 0 012.67-1.5c2.14 0 3.33 1.38 3.33 3.7V18h-3v-4.2c0-1.12-.42-1.88-1.53-1.88-0.84 0-1.34.57-1.56 1.12-.08.18-.1.43-.1.68V18h-3z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="site-footer__meta">
+          <span>&copy; <span data-current-year></span> EcoAware — Waste Management Awareness Portal.</span>
+          <span>Data stored locally: localStorage</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+

@@ -1,0 +1,95 @@
+{
+  "quiz": [
+    {
+      "id": 1,
+      "question": "Which item typically takes the longest to break down in the environment when littered?",
+      "options": ["Plastic grocery bag", "Banana peel", "Newspaper", "Cotton cloth"],
+      "correctIndex": 0,
+      "explanation": "Lightweight plastic bags can persist for hundreds of years, fragmenting into microplastics that continue to pollute soil and water."
+    },
+    {
+      "id": 2,
+      "question": "What is the most effective first step before sending plastic packaging for recycling?",
+      "options": [
+        "Rinse and dry the packaging",
+        "Mix it with kitchen scraps",
+        "Flatten it with heavy objects",
+        "Burn labels off with a lighter"
+      ],
+      "correctIndex": 0,
+      "explanation": "Keeping plastics clean and dry prevents contamination at the material recovery facility and increases the chance that it will be recycled."
+    },
+    {
+      "id": 3,
+      "question": "How can households cut methane emissions from food waste?",
+      "options": [
+        "Send peels to the landfill",
+        "Compost scraps or use bio-digesters",
+        "Spray leftovers with perfume",
+        "Seal wet waste inside plastic bags"
+      ],
+      "correctIndex": 1,
+      "explanation": "Composting or bio-digesting food scraps converts organic waste into useful soil amendments without producing methane-heavy landfill gases."
+    },
+    {
+      "id": 4,
+      "question": "Which of the following is a safe practice for handling old mobile phones?",
+      "options": [
+        "Burning cables to recover copper quickly",
+        "Discarding phones with mixed household waste",
+        "Wiping data and dropping them at an authorised centre",
+        "Storing them in humid areas until they corrode"
+      ],
+      "correctIndex": 2,
+      "explanation": "Authorised e-waste centres treat devices safely and ensure data privacy after devices are wiped."
+    },
+    {
+      "id": 5,
+      "question": "Why must industrial waste drums be clearly labelled and stored on bunded floors?",
+      "options": [
+        "Labels help workers identify risks and bunds contain leaks",
+        "It makes the warehouse look organised for visitors",
+        "Painted drums are easier to sell second-hand",
+        "Bunds make it easier to stack drums higher"
+      ],
+      "correctIndex": 0,
+      "explanation": "Clear labelling communicates hazards and bunded floors prevent spills from spreading into soil or drains."
+    },
+    {
+      "id": 6,
+      "question": "A neighbour reports piles of mixed waste near a stormwater drain. What should your response emphasise?",
+      "options": [
+        "Advise them to burn it at night",
+        "Collect details, log it, and flag the category for follow-up",
+        "Tell them it is not your responsibility",
+        "Suggest they push it into the drain before the rain"
+      ],
+      "correctIndex": 1,
+      "explanation": "Documentation helps track problem spots, and categorising the issue enables targeted clean-up and awareness drives."
+    },
+    {
+      "id": 7,
+      "question": "What habit keeps food waste from attracting pests at home?",
+      "options": [
+        "Leaving bins open for ventilation",
+        "Emptying wet waste daily into a sealed container",
+        "Sprinkling sugar over leftover food",
+        "Rinsing bins only once a month"
+      ],
+      "correctIndex": 1,
+      "explanation": "A sealed container emptied into a compost system each day eliminates smells and pest access."
+    },
+    {
+      "id": 8,
+      "question": "Why does EcoAware display a message that data is stored locally?",
+      "options": [
+        "To warn users that their browser may share data publicly",
+        "To reassure users that quiz attempts and reports stay on their device",
+        "Because the site cannot function without internet access",
+        "To encourage users to delete their cache before leaving"
+      ],
+      "correctIndex": 1,
+      "explanation": "EcoAware relies on localStorage for demo purposes, so the message clarifies that information never leaves the user's device."
+    }
+  ]
+}

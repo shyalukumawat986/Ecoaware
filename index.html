@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="EcoAware — Waste Management Awareness Portal with guides, quiz, reporting, dashboard, and printable poster."
+    />
+    <title>EcoAware — Waste Management Awareness Portal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Roboto:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script defer src="js/storage.js"></script>
+    <script defer src="js/data.js"></script>
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <a href="#main" class="skip-link">Skip to main content</a>
+    <header class="site-header" role="banner">
+      <div class="site-header__inner">
+        <a href="index.html" class="site-header__brand" aria-label="EcoAware home">
+          <span class="logo-mark" aria-hidden="true">EA</span>
+          <span>EcoAware</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <ul class="site-nav__list">
+            <li><a class="site-nav__link" href="index.html">Home</a></li>
+            <li><a class="site-nav__link" href="categories.html">Categories</a></li>
+            <li><a class="site-nav__link" href="quiz.html">Quiz</a></li>
+            <li><a class="site-nav__link" href="report.html">Report</a></li>
+            <li><a class="site-nav__link" href="dashboard.html">Dashboard</a></li>
+            <li><a class="site-nav__link" href="about.html">About</a></li>
+          </ul>
+        </nav>
+
+        <div class="utility-actions" aria-label="Utilities">
+          <div class="language-toggle" role="group" aria-label="Select language">
+            <button type="button" data-lang-toggle="en" aria-pressed="true">EN</button>
+            <span aria-hidden="true">|</span>
+            <button type="button" data-lang-toggle="hi" aria-pressed="false">HI</button>
+          </div>
+          <a href="poster.html" class="print-trigger" data-print-poster aria-label="Print awareness poster">
+            <svg
+              class="icon--sm"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M7 9V4h10v5" />
+              <rect x="6" y="13" width="12" height="7" rx="1.2" />
+              <path d="M6 13H4.4A1.4 1.4 0 013 11.6V10a2 2 0 012-2h14a2 2 0 012 2v1.6a1.4 1.4 0 01-1.4 1.4H18" />
+              <circle cx="18" cy="11" r="0.8" />
+            </svg>
+            <span>Print Poster</span>
+          </a>
+        </div>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          data-menu-toggle
+          aria-expanded="false"
+          aria-controls="primary-mobile-nav"
+          aria-label="Toggle navigation"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <nav
+      class="site-nav__mobile"
+      id="primary-mobile-nav"
+      data-mobile-nav
+      aria-label="Primary navigation mobile"
+      aria-hidden="true"
+    >
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link" href="index.html">Home</a></li>
+        <li><a class="site-nav__link" href="categories.html">Categories</a></li>
+        <li><a class="site-nav__link" href="quiz.html">Quiz</a></li>
+        <li><a class="site-nav__link" href="report.html">Report</a></li>
+        <li><a class="site-nav__link" href="dashboard.html">Dashboard</a></li>
+        <li><a class="site-nav__link" href="about.html">About</a></li>
+      </ul>
+      <div class="utility-actions utility-actions--mobile">
+        <div class="language-toggle" role="group" aria-label="Select language mobile">
+          <button type="button" data-lang-toggle="en" aria-pressed="true">EN</button>
+          <span aria-hidden="true">|</span>
+          <button type="button" data-lang-toggle="hi" aria-pressed="false">HI</button>
+        </div>
+        <a href="poster.html" class="print-trigger" data-print-poster aria-label="Print awareness poster">
+          <svg
+            class="icon--sm"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M7 9V4h10v5" />
+            <rect x="6" y="13" width="12" height="7" rx="1.2" />
+            <path d="M6 13H4.4A1.4 1.4 0 013 11.6V10a2 2 0 012-2h14a2 2 0 012 2v1.6a1.4 1.4 0 01-1.4 1.4H18" />
+            <circle cx="18" cy="11" r="0.8" />
+          </svg>
+          <span>Print</span>
+        </a>
+      </div>
+    </nav>
+
+    <main id="main" class="page page--home" data-page="home" tabindex="-1">
+      <section class="section hero" data-animate>
+        <div class="container hero__grid">
+          <div class="hero__content">
+            <span class="pill">Trusted guidance for greener neighbourhoods</span>
+            <h1>EcoAware — Small Actions, Big Change</h1>
+            <p>
+              Learn how to manage plastic, food, e-waste and industrial waste — quick tips, a short quiz, and local
+              reporting. Explore practical guides, printable assets, and dashboards you can demo in minutes.
+            </p>
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="#waste-categories">Explore Waste Types</a>
+              <a class="btn btn--secondary" href="quiz.html">Take Short Quiz</a>
+            </div>
+            <div class="hero__meta">
+              <span class="pill">Data saved locally on your device.</span>
+            </div>
+          </div>
+          <figure class="hero__visual">
+            <img
+              src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=1080&q=80"
+              alt="Volunteers sorting collected waste during a neighbourhood cleanup."
+              loading="lazy"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section class="section section--light" id="why-it-matters" data-animate>
+        <div class="container">
+          <div class="section__intro">
+            <span class="section__eyebrow">Why it matters</span>
+            <h2>Waste management protects people, places, and budgets</h2>
+            <p>
+              Unsorted garbage strains public services, impacts health, and wastes money. EcoAware highlights the
+              benefits of everyday stewardship so your community can act with confidence.
+            </p>
+          </div>
+          <div class="grid grid--three card-grid">
+            <article class="card card--compact" data-animate>
+              <div class="card__icon">
+                <svg viewBox="0 0 48 48" fill="none" stroke="#2E8B57" stroke-width="2.6">
+                  <circle cx="24" cy="24" r="18" />
+                  <path d="M14 26l6 6 12-14" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3 class="card__title">Environmental Impact</h3>
+              <p class="card__body">
+                Clean segregation reduces landfill load, keeps drains clear, and protects rivers from plastic and toxins.
+              </p>
+              <div class="card__footer">
+                <a class="btn btn--ghost" href="categories.html#plastic">Learn More</a>
+              </div>
+            </article>
+
+            <article class="card card--compact" data-animate>
+              <div class="card__icon">
+                <svg viewBox="0 0 48 48" fill="none" stroke="#20A4A0" stroke-width="2.6">
+                  <path d="M12 30c0-6.6 5.4-12 12-12s12 5.4 12 12" stroke-linecap="round" />
+                  <path d="M24 10a6 6 0 016 6v4a6 6 0 11-12 0v-4a6 6 0 016-6z" />
+                  <path d="M16 38h16" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3 class="card__title">Health &amp; Community</h3>
+              <p class="card__body">
+                Safer streets mean fewer pests, cleaner air, and empowered residents who know how to report issues fast.
+              </p>
+              <div class="card__footer">
+                <a class="btn btn--ghost" href="categories.html#food">Learn More</a>
+              </div>
+            </article>
+
+            <article class="card card--compact" data-animate>
+              <div class="card__icon">
+                <svg viewBox="0 0 48 48" fill="none" stroke="#F2C94C" stroke-width="2.6">
+                  <path d="M12 34l12-20 12 20" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M18 34h12" stroke-linecap="round" />
+                  <path d="M24 26v8" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3 class="card__title">Behavioural Change</h3>
+              <p class="card__body">
+                Bite-sized tips, quizzes, and printable material make it easy to build long-term habits at home or work.
+              </p>
+              <div class="card__footer">
+                <a class="btn btn--ghost" href="categories.html#ewaste">Learn More</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="waste-categories">
+        <div class="container">
+          <div class="section__intro">
+            <span class="section__eyebrow">Four key waste streams</span>
+            <h2>Get to know plastic, food, e-waste, and industrial waste</h2>
+            <p>
+              Each guide covers why the waste stream matters, major risks, and actionable solutions your audience can
+              implement immediately.
+            </p>
+          </div>
+          <div class="grid grid--four card-grid" data-categories-preview>
+            <div class="card card--placeholder">
+              <p>Loading categories…</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section quick-quiz" data-animate>
+        <div class="container quick-quiz__inner">
+          <div>
+            <span class="section__eyebrow">Interactive challenge</span>
+            <h2>Test your knowledge in under 5 minutes</h2>
+            <p>
+              Walk learners through 8 scenario-based questions. Immediate feedback and explanations reinforce the right
+              actions.
+            </p>
+          </div>
+          <div class="quick-quiz__cta">
+            <span class="badge">Question ready</span>
+            <a class="btn btn--primary" href="quiz.html">Start Quiz</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section poster-peek section--light" data-animate>
+        <div class="container poster-peek__grid">
+          <div class="poster-peek__copy">
+            <span class="section__eyebrow">Printable resource</span>
+            <h2>Preview the “Be Waste Wise!” poster</h2>
+            <p>
+              Share this one-page reminder at schools, offices, or housing societies. The layout is optimised for A4
+              printing and includes a QR code slot for your live demo link.
+            </p>
+            <div class="poster-peek__actions">
+              <a class="btn btn--primary" href="poster.html" data-print-poster>Print Poster</a>
+              <a class="btn btn--secondary" href="poster.html">Open Poster Page</a>
+            </div>
+          </div>
+          <article class="poster-card" aria-label="Be Waste Wise poster preview">
+            <header class="poster-card__header">
+              <div class="poster-card__icon" aria-hidden="true">EA</div>
+              <div>
+                <h3>Be Waste Wise!</h3>
+                <p>Small habits make massive impact.</p>
+              </div>
+            </header>
+            <div class="poster-card__body">
+              <div>
+                <h4>The 3 Rs</h4>
+                <ul>
+                  <li>Reduce: Carry reusables and choose low-packaging goods.</li>
+                  <li>Reuse: Repair, refill, and share items within your circle.</li>
+                  <li>Recycle: Keep wet, dry, and hazardous waste separate.</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Sort Your Waste</h4>
+                <ul>
+                  <li>Green bin: Food scraps &amp; garden clippings.</li>
+                  <li>Blue bin: Paper, plastic, metal, and glass.</li>
+                  <li>Red bin: E-waste, batteries, sanitary items.</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Avoid &amp; Do</h4>
+                <ul>
+                  <li>Skip burning or dumping in the open.</li>
+                  <li>Drain liquids before storing dry waste.</li>
+                  <li>Report overflowing spots to local teams.</li>
+                </ul>
+              </div>
+            </div>
+            <footer class="poster-card__footer">
+              <span>EcoAware Demo Poster</span>
+              <span>Scan the live link to learn more.</span>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section--cta" data-animate>
+        <div class="container section--cta__inner">
+          <div>
+            <h2>Report a problem in your area</h2>
+            <p>
+              Logging local issues creates awareness, helps plan cleanups, and demonstrates how a real system could route
+              work orders.
+            </p>
+          </div>
+          <a class="btn btn--primary" href="report.html">Open Report Page</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="site-footer__top">
+          <a class="site-footer__brand" href="index.html" aria-label="EcoAware home">
+            <span class="logo-mark" aria-hidden="true">EA</span>
+            EcoAware
+          </a>
+          <ul class="site-footer__links">
+            <li><a class="site-footer__link" href="about.html">About</a></li>
+            <li><a class="site-footer__link" href="mailto:team@ecoaware.demo">Contact</a></li>
+            <li><a class="site-footer__link" href="#">Privacy</a></li>
+          </ul>
+          <div class="site-footer__social" aria-label="Follow EcoAware">
+            <a href="https://twitter.com" aria-label="EcoAware on X">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round">
+                <path d="M4 4l16 16M20 4L4 20" />
+              </svg>
+            </a>
+            <a href="https://linkedin.com" aria-label="EcoAware on LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round">
+                <path d="M6.5 6.5a1.5 1.5 0 11-.01-3 1.5 1.5 0 01.01 3zM5 9h3v9H5zM10 9h3v1.5a3 3 0 012.67-1.5c2.14 0 3.33 1.38 3.33 3.7V18h-3v-4.2c0-1.12-.42-1.88-1.53-1.88-0.84 0-1.34.57-1.56 1.12-.08.18-.1.43-.1.68V18h-3z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="site-footer__meta">
+          <span>&copy; <span data-current-year></span> EcoAware — Waste Management Awareness Portal.</span>
+          <span>Data stored locally: localStorage</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+
